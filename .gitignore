@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+# Certificados y perfiles generados localmente; no subir artefactos de usuario.
+.mitmproxy/
+ios-trust-ca.mobileconfig
+*.pem
+*.key
+data/
